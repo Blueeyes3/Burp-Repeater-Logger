@@ -48,7 +48,7 @@ when you close Burp.
 
 ## Build
 
-Requirements: JDK 17+ and Maven.
+Requirements: JDK 21+ and Maven.
 
 ```bash
 mvn clean package
